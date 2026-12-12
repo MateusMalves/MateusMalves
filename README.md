@@ -20,6 +20,7 @@ Aberto a posições de Python/Backend, Cloud, DevOps e automação — Recife, h
 
 Projetos de portfólio com testes, CI e limites documentados no README de cada repositório. Nada aqui está deployado permanentemente em nuvem; a validação é local e em CI.
 
+- [cloud-native-order-platform](https://github.com/MateusMalves/cloud-native-order-platform) – FastAPI order platform on AWS EKS with Terraform, Kubernetes/Kustomize, Argo CD GitOps, Ansible, Prometheus/Grafana/Loki observability, Bash/Python automation, and CI validating every layer.
 - [pix-reconciliation-api](https://github.com/MateusMalves/pix-reconciliation-api) — conciliação de pagamentos Pix simulados: idempotência, matching determinístico, divergências, trilha de auditoria append-only e resolução manual.
 - [aws-eks-gitops-platform](https://github.com/MateusMalves/aws-eks-gitops-platform) — plataforma EKS com Terraform, Kubernetes, Argo CD, IRSA, NetworkPolicy e pipeline de publicação por OIDC, validada estaticamente e em CI, sem deploy.
 - [transactional-outbox-relay](https://github.com/MateusMalves/transactional-outbox-relay) — transactional outbox com relay por lease, Redis Streams, recuperação de pendentes e consumidor idempotente.
