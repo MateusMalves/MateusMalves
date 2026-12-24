@@ -1,40 +1,146 @@
-# Mateus Alves de Mendonça
+<div align="center">
 
-**Cloud & DevOps Engineer / Python Backend** — 10+ anos em TI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Mateus%20Alves%20de%20Mendon%C3%A7a&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&descAlignY=58&descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
 
-Trabalhei como AWS Cloud/DevOps Engineer de janeiro de 2022 a agosto de 2025, em contrato direto de longo prazo, de Analyst a Engineer, liderando times. Desde setembro de 2025 atuo como consultor e instrutor autônomo em Cloud/DevOps.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Python+s%C3%AAnior+desde+2016+%7C+Backend+%26+Dados;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP+%E2%80%94+j%C3%BAnior+em+SAP%2C+n%C3%A3o+em+engenharia;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
 
-Aberto a posições de Python/Backend, Cloud, DevOps e automação — Recife, híbrido ou remoto.
+<p>
+  <a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Recife%2FPE%20%C2%B7%20H%C3%ADbrido%20ou%20Remoto-111827?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife, híbrido ou remoto"/>
+  <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Aberto a oportunidades"/>
+  <img src="https://komarev.com/ghpvc/?username=MateusMalves&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-*Cloud & DevOps Engineer / Python Backend with 10+ years in IT, open to remote roles.*
+</div>
 
-## Stack
+---
 
-- **Cloud:** AWS (EC2, S3, RDS, EKS, Lambda, VPC, IAM, Glue)
-- **Infraestrutura e entrega:** Terraform, Docker, Kubernetes/EKS, CI/CD, GitOps com Argo CD
-- **Backend:** Python, FastAPI, Django, Flask
-- **Dados e mensageria:** PostgreSQL, Redis
-- **Observabilidade:** logs estruturados, métricas e tracing
+## 👨‍💻 Sobre mim
 
-## Projetos
+Sou **Cloud & DevOps Engineer / Python Backend**, com **10+ anos em TI**. Trabalhei como **AWS Cloud/DevOps Engineer de janeiro de 2022 a agosto de 2025**, em contrato direto de longo prazo, de Analyst a Engineer, liderando times. Desde setembro de 2025 atuo como **consultor e instrutor autônomo** em Cloud/DevOps, ensinando também em universidade.
 
-Projetos de portfólio com testes, CI e limites documentados no README de cada repositório. Nada aqui está deployado permanentemente em nuvem; a validação é local e em CI.
+Atualmente estou **estudando SAP ABAP** como transição deliberada de carreira: júnior em SAP, não júnior em engenharia. A escada de projetos ABAP aqui no perfil cobre relatório ALV/Open SQL, seleção com validação, tabelas internas e OO ABAP — cada um com explicação passo a passo ancorada em SQL/Python.
 
-- [cloud-native-order-platform](https://github.com/MateusMalves/cloud-native-order-platform) – FastAPI order platform on AWS EKS with Terraform, Kubernetes/Kustomize, Argo CD GitOps, Ansible, Prometheus/Grafana/Loki observability, Bash/Python automation, and CI validating every layer.
-- [pix-reconciliation-api](https://github.com/MateusMalves/pix-reconciliation-api) — conciliação de pagamentos Pix simulados: idempotência, matching determinístico, divergências, trilha de auditoria append-only e resolução manual.
-- [aws-eks-gitops-platform](https://github.com/MateusMalves/aws-eks-gitops-platform) — plataforma EKS com Terraform, Kubernetes, Argo CD, IRSA, NetworkPolicy e pipeline de publicação por OIDC, validada estaticamente e em CI, sem deploy.
-- [transactional-outbox-relay](https://github.com/MateusMalves/transactional-outbox-relay) — transactional outbox com relay por lease, Redis Streams, recuperação de pendentes e consumidor idempotente.
-- [agent-guardrails-lab](https://github.com/MateusMalves/agent-guardrails-lab) — guardrails para agentes: triagem de entrada, aprovação humana separada, quarentena de saída de ferramentas e avaliação rotulada, sem LLM real.
-- [TelecomX-2.0](https://github.com/MateusMalves/TelecomX-2.0) — pipeline de churn com Python/Pandas e PySpark, testes de paridade, Terraform para S3/Glue/Athena/IAM e dashboard Streamlit.
-- [rag-evaluation-lab](https://github.com/MateusMalves/rag-evaluation-lab) — avaliação de RAG com BM25 do zero, métricas por documento e benchmark difícil, sem APIs pagas.
-- [subscription-billing-engine](https://github.com/MateusMalves/subscription-billing-engine) — billing de assinaturas com proration, dunning executado por worker, âncora de recorrência sem deriva e concorrência garantida no banco.
-- [ledger-core](https://github.com/MateusMalves/ledger-core) — livro-razão de partida dobrada com imutabilidade por triggers, moeda única por lançamento e trial balance por moeda.
-- [notify-hub](https://github.com/MateusMalves/notify-hub) — notificações multi-canal com worker assíncrono, claim com lease e fencing contra worker antigo.
-- [inventory-reservation-api](https://github.com/MateusMalves/inventory-reservation-api) — reservas de estoque com TTL, sem oversell, idempotência reivindicada antes da checagem de estoque e ledger append-only protegido no banco.
+🎓 **ADS (Análise e Desenvolvimento de Sistemas)** em andamento na Universidade Cruzeiro do Sul, conclusão prevista para **dezembro de 2028** · Bacharelado em Engenharia de Software em andamento na UNINTER.
 
-## Idiomas
+🌍 **English fluent — IELTS C1 e TOEFL iBT 112 (2023)** · Japonês JLPT N4, perto do N3 · Espanhol intermediário.
 
-- Inglês avançado
-- Japonês JLPT N4, estudando para o N3
+> *Cloud & DevOps Engineer / Python Backend with 10+ years in IT (AWS, 2022–2025). Fluent English (IELTS C1, TOEFL iBT 112). Currently studying SAP ABAP. Open to Cloud, DevOps, Python Backend, Data and SAP ABAP roles — Recife hybrid or remote.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devmateusmalves/)
+---
+
+## 🛠️ Stack
+
+<div align="center">
+
+**☁️ Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,bash,git,github&perline=10" alt="Cloud e DevOps"/>
+
+**🐍 Backend & Dados**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,redis,mysql,sqlite&perline=8" alt="Backend e dados"/>
+
+**💻 Também trabalho com**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,vue,html,css,vscode&perline=7" alt="JavaScript, TypeScript e React"/>
+
+**📘 Estudando agora**
+
+<img src="https://img.shields.io/badge/SAP%20ABAP-em%20forma%C3%A7%C3%A3o-0A6ED1?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP em formação"/>
+<img src="https://img.shields.io/badge/Open%20SQL-ALV%20%C2%B7%20CDS%20%C2%B7%20OO%20ABAP-1F4E79?style=for-the-badge" alt="Open SQL, ALV, CDS, OO ABAP"/>
+
+</div>
+
+| Frente | O que domino |
+|---|---|
+| **Cloud** | AWS (EC2, S3, RDS, EKS, Lambda, VPC, IAM, Glue), redes, segurança, custo |
+| **Plataforma** | Docker, Kubernetes/EKS, Terraform, Ansible, CI/CD, GitOps com Argo CD, observabilidade |
+| **Backend** | Python sênior desde 2016, FastAPI, Django, Flask, APIs, mensageria, idempotência |
+| **Dados** | PostgreSQL, SQL avançado, modelagem, pipelines, Redis |
+| **Secundário** | JavaScript/TypeScript, React, React Native, Vue |
+| **Em formação** | SAP ABAP (clássico → CDS → RAP), Open SQL, ALV, OO ABAP |
+
+---
+
+## 🚀 Projetos em destaque
+
+Projetos de portfólio com testes, CI e limites documentados honestamente no README de cada repositório. Nada aqui fica deployado permanentemente em nuvem: a validação é local e em CI, sem custo ocioso.
+
+### ☁️ Cloud / DevOps / Plataforma
+
+- [**terraform-plan-guard**](https://github.com/MateusMalves/terraform-plan-guard) — gate de CI que lê o plano do Terraform (`terraform show -json`) e bloqueia delete/replace de recurso protegido, security group aberto, exposição pública, criptografia desligada e segredo em texto puro antes do apply. Waivers com data de expiração. Python puro, zero dependências.
+- [**cloud-native-order-platform**](https://github.com/MateusMalves/cloud-native-order-platform) — plataforma de pedidos FastAPI/PostgreSQL/Redis em AWS EKS com Terraform, Kubernetes/Kustomize, Argo CD GitOps, External Secrets, Ansible e observabilidade Prometheus/Grafana/Loki.
+- [**aws-eks-gitops-platform**](https://github.com/MateusMalves/aws-eks-gitops-platform) — plataforma EKS com Terraform, Argo CD, IRSA, NetworkPolicy e pipeline OIDC, validada estaticamente e em CI.
+
+### 🐍 Python Backend / Dados
+
+- [**dead-letter-replay-service**](https://github.com/MateusMalves/dead-letter-replay-service) — triagem de DLQ (poison vs. transitório), quarentena, replay com backoff e orçamento por fila, ingestão idempotente e auditoria append-only.
+- [**distributed-cron-scheduler**](https://github.com/MateusMalves/distributed-cron-scheduler) — agendador distribuído com lease, fencing e recuperação de execuções.
+- [**schema-registry-service**](https://github.com/MateusMalves/schema-registry-service) — registro de schemas com compatibilidade e evolução controlada.
+- [**slo-burn-rate-monitor**](https://github.com/MateusMalves/slo-burn-rate-monitor) — monitor de burn rate de SLO com alertas por janela.
+- [**transactional-outbox-relay**](https://github.com/MateusMalves/transactional-outbox-relay) — transactional outbox com relay por lease, Redis Streams e consumidor idempotente.
+- [**rag-evaluation-lab**](https://github.com/MateusMalves/rag-evaluation-lab) — avaliação de RAG com BM25 do zero e benchmark difícil, sem APIs pagas.
+
+### 📘 SAP ABAP em formação
+
+- [**abap-oo-order-delivery-guard**](https://github.com/MateusMalves/abap-oo-order-delivery-guard) — OO ABAP: interface, classe abstrata, policies polimórficas de bloqueio de entrega SD e exceção própria `ZCX_`.
+- [**abap-internal-tables-stock-recon**](https://github.com/MateusMalves/abap-internal-tables-stock-recon) — reconciliação de estoque em memória com tabelas internas hashed, `FOR ALL ENTRIES` e agregação sem SELECT dentro de LOOP.
+- [**abap-po-selection-validation**](https://github.com/MateusMalves/abap-po-selection-validation) — tela de seleção com validação, F4 customizado e validador puro testável sobre pedidos de compra.
+- [**abap-stock-report-alv**](https://github.com/MateusMalves/abap-stock-report-alv) — relatório ALV com Open SQL, JOINs e agregações sobre MARA/MAKT/MARD.
+
+<details>
+<summary><b>📂 Mais projetos</b></summary>
+
+<br/>
+
+- [release-gate-registry](https://github.com/MateusMalves/release-gate-registry) — proveniência de build, quality gates, promoções e rollback.
+- [webhook-delivery-service](https://github.com/MateusMalves/webhook-delivery-service) — entrega de webhooks com retry, assinatura e idempotência.
+- [telemetry-pipeline-platform](https://github.com/MateusMalves/telemetry-pipeline-platform) — pipeline de telemetria com ingestão, agregação e alertas.
+- [infra-drift-monitor](https://github.com/MateusMalves/infra-drift-monitor) — detecção de drift de infraestrutura.
+- [feature-flag-service](https://github.com/MateusMalves/feature-flag-service) — feature flags com avaliação determinística e rollout.
+- [pix-reconciliation-api](https://github.com/MateusMalves/pix-reconciliation-api) — conciliação Pix simulada com matching determinístico e trilha de auditoria.
+- [TelecomX-2.0](https://github.com/MateusMalves/TelecomX-2.0) — pipeline de churn com Python/Pandas, PySpark e Terraform para S3/Glue/Athena.
+- [agent-guardrails-lab](https://github.com/MateusMalves/agent-guardrails-lab) — guardrails para agentes com aprovação humana e quarentena de saída.
+- [ledger-core](https://github.com/MateusMalves/ledger-core) — livro-razão de partida dobrada com imutabilidade por triggers.
+- [notify-hub](https://github.com/MateusMalves/notify-hub) — notificações multi-canal com claim por lease e fencing.
+- [inventory-reservation-api](https://github.com/MateusMalves/inventory-reservation-api) — reservas de estoque com TTL e sem oversell.
+- [subscription-billing-engine](https://github.com/MateusMalves/subscription-billing-engine) — billing com proration, dunning e âncora de recorrência sem deriva.
+
+</details>
+
+---
+
+## 📊 GitHub em números
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusMalves&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MateusMalves&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=MateusMalves&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+---
+
+## 🌱 Agora
+
+- 📘 Subindo a escada **SAP ABAP**: clássico → ABAP Unit → CDS → BAPI/BAdI → RAP
+- ☁️ Projeto sênior semanal rotacionando DevOps/Cloud, Python, Dados e IA generativa
+- 🎓 ADS até dezembro de 2028
+- 🇯🇵 Japonês rumo ao N3 · 🇨🇳 Mandarim começando em 2027
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="footer"/>
+
+**Aberto a Cloud, DevOps, Python Backend, Dados e SAP ABAP — Recife híbrido ou remoto.**
+
+<a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/Vamos%20conversar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+</div>
