@@ -122,9 +122,11 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MateusMalves&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MateusMalves&theme=tokyonight" width="100%" alt="Profile details"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=MateusMalves&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" alt="GitHub trophies"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MateusMalves&theme=tokyonight" alt="Repos per language"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MateusMalves&theme=tokyonight" alt="Most commit language"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MateusMalves&theme=tokyonight&utcOffset=-3" alt="Productive time"/>
 
 </div>
 
