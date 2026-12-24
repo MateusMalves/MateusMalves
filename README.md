@@ -19,13 +19,13 @@
 
 Sou **Cloud & DevOps Engineer / Python Backend**, com **10+ anos em TI**. Trabalhei como **AWS Cloud/DevOps Engineer de janeiro de 2022 a agosto de 2025**, em contrato direto de longo prazo, de Analyst a Engineer, liderando times. Desde setembro de 2025 atuo como **consultor e instrutor autônomo** em Cloud/DevOps, ensinando também em universidade.
 
-Atualmente estou **estudando SAP ABAP** como transição deliberada de carreira: júnior em SAP, não júnior em engenharia. A escada de projetos ABAP aqui no perfil cobre relatório ALV/Open SQL, seleção com validação, tabelas internas e OO ABAP — cada um com explicação passo a passo ancorada em SQL/Python.
+Atualmente estou **estudando SAP ABAP, CDS e RAP** como transição deliberada de carreira: júnior em SAP, não júnior em engenharia. A escada de projetos ABAP aqui no perfil cobre relatório ALV/Open SQL, seleção com validação, tabelas internas e OO ABAP, rumo a ABAP Unit, CDS views e RAP — cada um com explicação passo a passo ancorada em SQL/Python.
 
 🎓 **ADS (Análise e Desenvolvimento de Sistemas)** em andamento na Universidade Cruzeiro do Sul, conclusão prevista para **dezembro de 2028** · Bacharelado em Engenharia de Software em andamento na UNINTER.
 
 🌍 **English fluent — IELTS C1 e TOEFL iBT 112 (2023)** · Japonês JLPT N4, perto do N3 · Espanhol intermediário.
 
-> *Cloud & DevOps Engineer / Python Backend with 10+ years in IT (AWS, 2022–2025). Fluent English (IELTS C1, TOEFL iBT 112). Currently studying SAP ABAP. Open to Cloud, DevOps, Python Backend, Data and SAP ABAP roles — Recife hybrid or remote.*
+> *Cloud & DevOps Engineer / Python Backend with 10+ years in IT (AWS, 2022–2025). Fluent English (IELTS C1, TOEFL iBT 112). Currently studying SAP ABAP, CDS and RAP. Open to Cloud, DevOps, Python Backend, Data and SAP ABAP roles — Recife hybrid or remote.*
 
 ---
 
@@ -48,7 +48,9 @@ Atualmente estou **estudando SAP ABAP** como transição deliberada de carreira:
 **📘 Estudando agora**
 
 <img src="https://img.shields.io/badge/SAP%20ABAP-em%20forma%C3%A7%C3%A3o-0A6ED1?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP em formação"/>
-<img src="https://img.shields.io/badge/Open%20SQL-ALV%20%C2%B7%20CDS%20%C2%B7%20OO%20ABAP-1F4E79?style=for-the-badge" alt="Open SQL, ALV, CDS, OO ABAP"/>
+<img src="https://img.shields.io/badge/CDS-Core%20Data%20Services-1F4E79?style=for-the-badge" alt="CDS Core Data Services"/>
+<img src="https://img.shields.io/badge/RAP-RESTful%20ABAP%20Programming-14532D?style=for-the-badge" alt="RAP RESTful ABAP Programming Model"/>
+<img src="https://img.shields.io/badge/Open%20SQL-ALV%20%C2%B7%20OO%20ABAP-334155?style=for-the-badge" alt="Open SQL, ALV, OO ABAP"/>
 
 </div>
 
@@ -59,7 +61,7 @@ Atualmente estou **estudando SAP ABAP** como transição deliberada de carreira:
 | **Backend** | Python sênior desde 2016, FastAPI, Django, Flask, APIs, mensageria, idempotência |
 | **Dados** | PostgreSQL, SQL avançado, modelagem, pipelines, Redis |
 | **Secundário** | JavaScript/TypeScript, React, React Native, Vue |
-| **Em formação** | SAP ABAP (clássico → CDS → RAP), Open SQL, ALV, OO ABAP |
+| **Em formação** | SAP ABAP clássico, CDS (Core Data Services), RAP (RESTful ABAP Programming Model), Open SQL, ALV, OO ABAP |
 
 ---
 
@@ -130,7 +132,7 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 
 ## 🌱 Agora
 
-- 📘 Subindo a escada **SAP ABAP**: clássico → ABAP Unit → CDS → BAPI/BAdI → RAP
+- 📘 Subindo a escada **SAP ABAP**: clássico → ABAP Unit → **CDS** → BAPI/BAdI → **RAP**
 - ☁️ Projeto sênior semanal rotacionando DevOps/Cloud, Python, Dados e IA generativa
 - 🎓 ADS até dezembro de 2028
 - 🇯🇵 Japonês rumo ao N3 · 🇨🇳 Mandarim começando em 2027
