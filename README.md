@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Mateus%20Alves%20de%20Mendon%C3%A7a&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&descAlignY=58&descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Python+s%C3%AAnior+desde+2016+%7C+Backend+%26+Dados;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Dev+desde+2015+%7C+Python+desde+2016;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -58,7 +58,7 @@ Atualmente estou **estudando SAP ABAP, CDS e RAP** como transição deliberada d
 |---|---|
 | **Cloud** | AWS (EC2, S3, RDS, EKS, Lambda, VPC, IAM, Glue), redes, segurança, custo |
 | **Plataforma** | Docker, Kubernetes/EKS, Terraform, Ansible, CI/CD, GitOps com Argo CD, observabilidade |
-| **Backend** | Python sênior desde 2016, FastAPI, Django, Flask, APIs, mensageria, idempotência |
+| **Backend** | Python desde 2016, FastAPI, Django, Flask, APIs, mensageria, idempotência |
 | **Dados** | PostgreSQL, SQL avançado, modelagem, pipelines, Redis |
 | **Secundário** | JavaScript/TypeScript, React, React Native, Vue |
 | **Em formação** | SAP ABAP clássico, CDS (Core Data Services), RAP (RESTful ABAP Programming Model), Open SQL, ALV, OO ABAP |
