@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Mateus%20Alves%20de%20Mendon%C3%A7a&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&descAlignY=58&descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=220&amp;section=header&amp;text=Mateus%20Alves%20de%20Mendon%C3%A7a&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&amp;descAlignY=58&amp;descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Dev+desde+2015+%7C+Python+desde+2016;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Dev+desde+2015+%7C+Python+desde+2016;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
 
 <p>
-  <a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Recife%2FPE%20%C2%B7%20H%C3%ADbrido%20ou%20Remoto-111827?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife, híbrido ou remoto"/>
-  <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Aberto a oportunidades"/>
-  <img src="https://komarev.com/ghpvc/?username=MateusMalves&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Recife%2FPE%20%C2%B7%20H%C3%ADbrido%20ou%20Remoto-111827?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Recife, híbrido ou remoto"/>
+  <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-16A34A?style=for-the-badge&amp;logo=checkmarx&amp;logoColor=white" alt="Aberto a oportunidades"/>
+  <img src="https://komarev.com/ghpvc/?username=MateusMalves&amp;style=for-the-badge&amp;color=0ea5e9&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 </div>
@@ -35,19 +35,19 @@ Atualmente estou **estudando SAP ABAP, CDS e RAP** como transição deliberada d
 
 **☁️ Cloud & DevOps**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,bash,git,github&perline=10" alt="Cloud e DevOps"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,bash,git,github&amp;perline=10" alt="Cloud e DevOps"/>
 
 **🐍 Backend & Dados**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,redis,mysql,sqlite&perline=8" alt="Backend e dados"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,redis,mysql,sqlite&amp;perline=8" alt="Backend e dados"/>
 
 **💻 Também trabalho com**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vue,html,css,vscode&perline=7" alt="JavaScript, TypeScript e React"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,vue,html,css,vscode&amp;perline=7" alt="JavaScript, TypeScript e React"/>
 
 **📘 Estudando agora**
 
-<img src="https://img.shields.io/badge/SAP%20ABAP-em%20forma%C3%A7%C3%A3o-0A6ED1?style=for-the-badge&logo=sap&logoColor=white" alt="SAP ABAP em formação"/>
+<img src="https://img.shields.io/badge/SAP%20ABAP-em%20forma%C3%A7%C3%A3o-0A6ED1?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP ABAP em formação"/>
 <img src="https://img.shields.io/badge/CDS-Core%20Data%20Services-1F4E79?style=for-the-badge" alt="CDS Core Data Services"/>
 <img src="https://img.shields.io/badge/RAP-RESTful%20ABAP%20Programming-14532D?style=for-the-badge" alt="RAP RESTful ABAP Programming Model"/>
 <img src="https://img.shields.io/badge/Open%20SQL-ALV%20%C2%B7%20OO%20ABAP-334155?style=for-the-badge" alt="Open SQL, ALV, OO ABAP"/>
@@ -120,9 +120,9 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusMalves&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MateusMalves&theme=tokyonight" width="100%" alt="Profile details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MateusMalves&amp;theme=tokyonight" width="100%" alt="Profile details"/>
 
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MateusMalves&theme=tokyonight" alt="Repos per language"/>
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MateusMalves&theme=tokyonight" alt="Most commit language"/>
@@ -141,10 +141,10 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2C5364,50:203A43,100:0F2027&amp;height=120&amp;section=footer" width="100%" alt="footer"/>
 
 **Aberto a Cloud, DevOps, Python Backend, Dados e SAP ABAP — Recife híbrido ou remoto.**
 
-<a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/Vamos%20conversar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/Vamos%20conversar%20no%20LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
 
 </div>
