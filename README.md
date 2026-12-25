@@ -117,7 +117,7 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusMalves&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
