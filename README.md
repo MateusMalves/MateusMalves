@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=220&amp;section=header&amp;text=Mateus%20Alves%20de%20Mendon%C3%A7a&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&amp;descAlignY=58&amp;descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=200&amp;section=header&amp;text=Mateus%20Alves%20de%20Mendon%C3%A7a&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=42" width="100%" alt="Mateus Alves de Mendonça"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Dev+desde+2015+%7C+Python+desde+2016;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
 
@@ -117,16 +117,16 @@ Projetos de portfólio com testes, CI e limites documentados honestamente no REA
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusMalves&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MateusMalves&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusMalves&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MateusMalves&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MateusMalves&amp;theme=tokyonight" width="100%" alt="Profile details"/>
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MateusMalves&theme=tokyonight" alt="Repos per language"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MateusMalves&theme=tokyonight" alt="Most commit language"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MateusMalves&theme=tokyonight&utcOffset=-3" alt="Productive time"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MateusMalves&amp;theme=tokyonight" alt="Repos per language"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MateusMalves&amp;theme=tokyonight" alt="Most commit language"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MateusMalves&amp;theme=tokyonight&amp;utcOffset=-3" alt="Productive time"/>
 
 </div>
 
