@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Mateus%20Alves%20de%20Mendon%C3%A7a&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Python%20Backend%20%7C%20SAP%20ABAP%20em%20forma%C3%A7%C3%A3o&descAlignY=58&descSize=17" width="100%" alt="Mateus Alves de Mendonça"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Python+s%C3%AAnior+desde+2016+%7C+Backend+%26+Dados;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP+%E2%80%94+j%C3%BAnior+em+SAP%2C+n%C3%A3o+em+engenharia;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=10%2B+anos+em+TI+%E2%80%94+AWS+Cloud%2FDevOps+Engineer+(2022%E2%80%932025);Python+s%C3%AAnior+desde+2016+%7C+Backend+%26+Dados;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+GitOps;Estudando+SAP+ABAP%2C+CDS+e+RAP;English+fluent+%E2%80%94+IELTS+C1+%C2%B7+TOEFL+iBT+112" alt="Typing SVG"/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/devmateusmalves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -19,7 +19,7 @@
 
 Sou **Cloud & DevOps Engineer / Python Backend**, com **10+ anos em TI**. Trabalhei como **AWS Cloud/DevOps Engineer de janeiro de 2022 a agosto de 2025**, em contrato direto de longo prazo, de Analyst a Engineer, liderando times. Desde setembro de 2025 atuo como **consultor e instrutor autônomo** em Cloud/DevOps, ensinando também em universidade.
 
-Atualmente estou **estudando SAP ABAP, CDS e RAP** como transição deliberada de carreira: júnior em SAP, não júnior em engenharia. A escada de projetos ABAP aqui no perfil cobre relatório ALV/Open SQL, seleção com validação, tabelas internas e OO ABAP, rumo a ABAP Unit, CDS views e RAP — cada um com explicação passo a passo ancorada em SQL/Python.
+Atualmente estou **estudando SAP ABAP, CDS e RAP** como transição deliberada de carreira, com aprendizado acadêmico e projetos práticos publicados aqui no perfil: relatório ALV/Open SQL, seleção com validação, tabelas internas e OO ABAP, rumo a ABAP Unit, CDS views e RAP. Cada projeto tem explicação passo a passo ancorada em SQL/Python.
 
 🎓 **ADS (Análise e Desenvolvimento de Sistemas)** em andamento na Universidade Cruzeiro do Sul, conclusão prevista para **dezembro de 2028** · Bacharelado em Engenharia de Software em andamento na UNINTER.
 
